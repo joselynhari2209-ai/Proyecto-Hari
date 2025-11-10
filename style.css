@@ -1,0 +1,161 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    overflow-x: hidden;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f5a9bc;
+  color: white;
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 3rem 1rem 1rem;
+    background: linear-gradient(135deg, #f8c8dc, #f5a9bc);
+    color: white;
+    font-family: 'Great Vibes', cursive;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navbar */
+.navbar {
+    margin-top: 1rem;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.nav-menu a:hover {
+    background-color: rgba(255,255,255,0.3);
+}
+
+/* Galería */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.galeria-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.1);
+}
+
+.galeria-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* Cuadro de texto flotante */
+.info-producto {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255, 192, 203, 0.85);
+    backdrop-filter: blur(5px);
+    padding: 1rem;
+    text-align: center;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    transition: transform 0.3s ease;
+    transform: translateY(100%);
+}
+
+.galeria-item:hover .info-producto {
+    transform: translateY(0);
+}
+
+.info-producto h3 {
+    color: #d46a9f;
+    margin-bottom: 0.3rem;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.5rem;
+}
+
+.info-producto p {
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.cuadro-texto-ancho {
+    background: rgba(255, 182, 193, 0.9); /* rosa pastel semi-transparente */
+    padding: 25px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    max-width: 90%;        /* ocupa casi todo el ancho */
+    margin: 30px auto;     /* centrado horizontal */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cuadro-texto-ancho h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: #d46a9f;
+    margin-bottom: 15px;
+}
+
+.cuadro-texto-ancho p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Efecto hover */
+.cuadro-texto-ancho:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.25);
+}

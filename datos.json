@@ -1,0 +1,40 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Queso Chorotega Fresco",
+            "categoria": "Quesos",
+            "descripcion": "Queso artesanal hecho con leche de vacas guanacastecas, ideal para acompañar gallo pinto.",
+            "precio": 2500,
+            "stock": 5,
+            "imagen": "producto1.jpg"
+        },
+        {
+            "id": 2,
+            "nombre": "Miel de Sabanas",
+            "categoria": "Miel",
+            "descripcion": "Miel pura recolectada en las sabanas secas de Guanacaste, con notas florales únicas.",
+            "precio": 3500,
+            "stock": 10,
+            "imagen": "producto2.jpg"
+        },
+        {
+            "id": 3,
+            "nombre": "Artesanía en Cerámica",
+            "categoria": "Artesanías",
+            "descripcion": "Piezas de cerámica inspiradas en tradiciones chorotegas, hechas a mano en Liberia.",
+            "precio": 4500,
+            "stock": 3,
+            "imagen": "producto3.jpg"
+        },
+        {
+            "id": 4,
+            "nombre": "Guaro Artesanal",
+            "categoria": "Bebidas",
+            "descripcion": "Destilado tradicional de caña de azúcar, embotellado en Guanacaste para fiestas locales.",
+            "precio": 2000,
+            "stock": 8,
+            "imagen": "producto4.jpg"
+        }
+    ]
+}

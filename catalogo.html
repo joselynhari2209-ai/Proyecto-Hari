@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Productos</title>
+    <link rel="stylesheet" href="catalogo.css">
+</head>
+<body>
+ 
+<header>
+        <h1>Artesanías Encantadas</h1>
+        <p>Descubre productos únicos hechos con amor</p>
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+            
+            </ul>
+        </nav>
+    </header>
+
+    
+
+    <main>
+        <section class="catalogo">
+            <div class="catalogo-grid">
+                <!-- Producto 1 -->
+                <div class="producto">
+                    <img src="https://thefoodtech.com/wp-content/uploads/2024/09/Quesos-artesanales-en-mexico-normativas-demnominaciones.jpg" alt="Producto 1">
+                    <div class="info-producto">
+                        <h3>Producto 1</h3>
+                        <p>Queso artesanal de la región.</p>
+                        <p class="precio">$2500</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto">
+                    <img src="https://revistaambigu.com/wp-content/uploads/2024/04/Cafe-Artesanal-1-1920x1024.jpg" alt="Producto 2">
+                    <div class="info-producto">
+                        <h3>Producto 2</h3>
+                        <p>Cafe artesanal.</p>
+                        <p class="precio">$3050</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto">
+                    <img src="https://img77.uenicdn.com/image/upload/v1559748836/category/shutterstock_168330428.jpg" alt="Producto 3">
+                    <div class="info-producto">
+                        <h3>Producto 3</h3>
+                        <p>Jabones Artesanales.</p>
+                        <p class="precio">$1500</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="producto">
+                    <img src="https://th.bing.com/th/id/R.69f78aabc74d5d44761c7aa3979d14c0?rik=varZ2D%2b5uXYeLg&pid=ImgRaw&r=0" alt="Producto 4">
+                    <div class="info-producto">
+                        <h3>Producto 4</h3>
+                        <p>Lacteos.</p>
+                        <p class="precio">$1900</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="producto">
+                    <img src="https://www.dailypreppernews.com/wp-content/uploads/2021/01/Home-Canned-Fruits-Vegetables-Meats.jpg" alt="Producto 5">
+                    <div class="info-producto">
+                        <h3>Producto 5</h3>
+                        <p>Vegetales</p>
+                        <p class="precio">$3500</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="producto">
+                    <img src="https://cdn.totallythebomb.com/wp-content/uploads/2019/09/shutterstock_164302154-700x467.jpg" alt="Producto 6">
+                    <div class="info-producto">
+                        <h3>Producto 6</h3>
+                        <p>Mermelada.</p>
+                        <p class="precio">$1800</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 7 -->
+                <div class="producto">
+                    <img src="https://th.bing.com/th/id/OIP.vFtEU6b6LklhD6FOqhEGAgHaFh?w=215&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Producto 7">
+                    <div class="info-producto">
+                        <h3>Producto 7</h3>
+                        <p>Artesanias en madera.</p>
+                        <p class="precio">$5099</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 8 -->
+                <div class="producto">
+                    <img src="https://heberfarma.com/wp-content/uploads/2022/01/jabones-artesanales.jpg" alt="Producto 8">
+                    <div class="info-producto">
+                        <h3>Producto 8</h3>
+                        <p>Jabones Artesanales</p>
+                        <p class="precio">$1400</p>
+                        <button class="btn-agregar">Agregar al carrito</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<main class="main">
+    <section class="products" id="products">
+  
+    </section>
+
+    <aside class="cart" id="cart" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Tu pedido</h3>
+        <button id="closeCart" aria-label="Cerrar carrito">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-summary">
+        <div class="subtotal">Total: <strong id="subtotal">₡0</strong></div>
+        <button id="checkoutBtn" class="btn primary">Realizar pedido</button>
+      </div>
+    </aside>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close">✕</button>
+      <h2>Confirmar pedido</h2>
+      <p id="orderSummary">Revisa tu pedido antes de confirmar.</p>
+      <button id="confirmOrder" class="btn primary">Confirmar</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+
+
+<main class="main">
+    <section class="products" id="products">
+  
+     <footer>
+        <p>&copy; 2025 Artesanías Encantadas. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
